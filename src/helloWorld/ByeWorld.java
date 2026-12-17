@@ -2,7 +2,6 @@ package helloWorld;
 
 public class ByeWorld {
     public static void main(String args[]) {
-		System.out.println("Goodbye World!");
-		System.out.println("Goodbye World 2!");
+		System.out.println("Haha World!");
 	}
 }
